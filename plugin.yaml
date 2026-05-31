@@ -1,0 +1,17 @@
+name: comet-cdp-control
+version: 0.3.0
+description: Local Comet/CDP bridge, headless/static fast path, semantic browser control, high-level interactions, terminal-state waits, structured extraction, and per-site learning memory for Hermes running in WSL while Comet runs on Windows.
+provides_tools:
+  - comet_cdp_prepare
+  - comet_cdp_status
+  - comet_cdp_list_tabs
+  - comet_browser_http_probe
+  - comet_browser_select_tab
+  - comet_browser_navigate
+  - comet_browser_snapshot
+  - comet_browser_click
+  - comet_browser_fill
+  - comet_browser_wait_state
+  - comet_browser_extract
+  - comet_browser_learn_site
+  - comet_browser_site_memory
